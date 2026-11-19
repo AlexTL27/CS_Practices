@@ -60,7 +60,7 @@ public class LienzoControl : Control
         
         var posX = centro.X + (_radioHoras * Math.Sin(radianesHora));
         var posY = centro.Y - (_radioHoras * Math.Cos(radianesHora));
-        
+     
         
         
         //Calcular manecilla para los minutos
@@ -86,4 +86,5 @@ public class LienzoControl : Control
         context.DrawLine(lapiz, centro,new Point(posXSegundos,posYSegundos));
         
     }
+
 }

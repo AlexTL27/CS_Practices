@@ -17,7 +17,7 @@
     </Design.DataContext>
 
     <Grid  RowDefinitions="*,8*,*"  ColumnDefinitions="*,8*,*">
-        <Border Grid.Row="1" Grid.Column="1" BorderBrush="White" BorderThickness="2">
+        <Border Grid.Row="1" Grid.Column="1">
             <Local:LienzoControl ></Local:LienzoControl>
         </Border>
     </Grid>
